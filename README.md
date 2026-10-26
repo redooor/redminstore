@@ -59,7 +59,7 @@ npm run dev
 Require the package from your Laravel app, publish assets, and run RedminPortal migrations/seeds as needed:
 
 ```bash
-composer require redooor/redminstore
+composer require redooor/redminstore:^1.0
 php artisan vendor:publish --tag=redminstore-public --force
 ```
 

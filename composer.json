@@ -1,7 +1,8 @@
 {
     "name": "redooor/redminstore",
-    "description": "RedminStore is a Laravel 12/13 + Inertia storefront theme for ecommerce sites using RedminPortal as the backend administration tool.",
+    "description": "RedminStore is a Laravel 13 + Inertia storefront theme for ecommerce sites using RedminPortal as the backend administration tool.",
     "keywords": ["package", "laravel", "redooor", "redmin", "portal", "ecommerce", "frontend", "store", "inertia", "vue", "tailwind"],
+    "version": "1.0.0",
     "license": "MIT",
     "authors": [
         {
